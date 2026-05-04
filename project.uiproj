@@ -1,0 +1,6 @@
+{
+  "Name": "REFramework",
+  "ProjectType": "Process",
+  "Description": "Modelo REFramework para a Razonet.",
+  "MainFile": "Main.xaml"
+}
