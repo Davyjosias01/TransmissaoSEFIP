@@ -345,6 +345,61 @@
             <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
+        <If DisplayName="If - CNPJ existe" sap:VirtualizedContainerService.HintSize="450,169" sap2010:WorkflowViewState.IdRef="If_CnpjExistence">
+          <If.Condition>
+            <InArgument x:TypeArguments="x:Boolean">
+              <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue_CnpjIsNullOrWhiteSpace">String.IsNullOrWhiteSpace(companyCnpj)</CSharpValue>
+            </InArgument>
+          </If.Condition>
+          <If.Then>
+            <Assign DisplayName="Assign - Compila erro CNPJ vazio" sap:VirtualizedContainerService.HintSize="416,100" sap2010:WorkflowViewState.IdRef="Assign_CnpjError">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">
+                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference_CnpjError">stringBusinessExceptionCompilation</CSharpReference>
+                </OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">
+                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue_CnpjErrorMsg">stringBusinessExceptionCompilation + "CNPJ da empresa não encontrado ou está vazio." + Environment.NewLine</CSharpValue>
+                </InArgument>
+              </Assign.Value>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </Assign>
+          </If.Then>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </If>
+        <If DisplayName="If - Lança BusinessException se há erros" sap:VirtualizedContainerService.HintSize="450,169" sap2010:WorkflowViewState.IdRef="If_ThrowBusinessException">
+          <If.Condition>
+            <InArgument x:TypeArguments="x:Boolean">
+              <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue_HasErrors">!String.IsNullOrEmpty(stringBusinessExceptionCompilation)</CSharpValue>
+            </InArgument>
+          </If.Condition>
+          <If.Then>
+            <Throw DisplayName="Throw - BusinessRuleException" sap:VirtualizedContainerService.HintSize="416,67" sap2010:WorkflowViewState.IdRef="Throw_BusinessException">
+              <InArgument x:TypeArguments="s:Exception">
+                <CSharpValue x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="CSharpValue_BusinessException">new UiPath.Core.BusinessRuleException(stringBusinessExceptionCompilation)</CSharpValue>
+              </InArgument>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </Throw>
+          </If.Then>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </If>
       </Sequence>
     </Sequence>
     <Sequence sap2010:Annotation.AnnotationText="Toda iteração com a UI deve ser executada dentro dessa sequencia" DisplayName="Operational" sap:VirtualizedContainerService.HintSize="484,213" sap2010:WorkflowViewState.IdRef="Sequence_22">
