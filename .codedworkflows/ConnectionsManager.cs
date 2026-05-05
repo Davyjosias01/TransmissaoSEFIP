@@ -1,7 +1,7 @@
 using UiPath.CodedWorkflows;
 using System;
 
-namespace REFramework
+namespace TransmissaoSEFIP
 {
     public class ConnectionsManager
     {

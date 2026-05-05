@@ -1,6 +1,6 @@
 {
-  "Name": "REFramework",
+  "Name": "TransmissaoSEFIP",
   "ProjectType": "Process",
-  "Description": "Modelo REFramework para a Razonet.",
+  "Description": "Processo de transmissão da obrigatoriedade fiscal SEFIP (Sistema Empresa de Recolhimento do FGTS e Informações à Previdência Social) para as empresas clientes da Razonet.",
   "MainFile": "Main.xaml"
 }
