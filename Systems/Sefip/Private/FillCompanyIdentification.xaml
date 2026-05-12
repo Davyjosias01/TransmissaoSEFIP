@@ -91,13 +91,13 @@
       <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="FillCompanyIdentification" sap:VirtualizedContainerService.HintSize="902,530" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="FillCompanyIdentification" sap:VirtualizedContainerService.HintSize="972,805.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="FillCompanyIdentification" sap:VirtualizedContainerService.HintSize="450,507" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="FillCompanyIdentification" sap:VirtualizedContainerService.HintSize="450,376" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -105,7 +105,7 @@
       </sap:WorkflowViewStateService.ViewState>
       <ui:TypeInto AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into - Tipo: " sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="TypeInto_1" Text="1[k(enter)]">
         <ui:TypeInto.Target>
-          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6e463414-3ec9-4a91-931a-7e2cbd9c3941" InformativeScreenshot="0778fa905bb64bf67e508bfaf2e24553" Selector="&lt;wnd app='sefip.exe' cls='TfrmConfiguraSEFIP' title='Sistema Empresa de Recolhimento do FGTS e Informações à Previdên*' /&gt;&lt;wnd cls='TPage' title='ManterResponsavel' /&gt;&lt;wnd cls='TGroupBox' title='Inscrição' /&gt;&lt;wnd cls='TComboBox' /&gt;" WaitForReady="COMPLETE">
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6e463414-3ec9-4a91-931a-7e2cbd9c3941" InformativeScreenshot="596254c8a6a90f5661ad94e0369513bc" Selector="&lt;wnd app='sefip.exe' cls='TfrmPrincipalSEFIP' title='SEFIP - Inclusão de Nova Empresa' /&gt;&lt;wnd cls='TGroupBox' title='Inscrição' /&gt;&lt;wnd cls='TComboBox' /&gt;" WaitForReady="COMPLETE">
             <ui:Target.TimeoutMS>
               <InArgument x:TypeArguments="x:Int32" />
             </ui:Target.TimeoutMS>
@@ -118,9 +118,9 @@
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
       </ui:TypeInto>
-      <ui:TypeInto AlterIfDisabled="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" DelayBefore="500" DisplayName="Type Into - Número: " EmptyField="True" sap:VirtualizedContainerService.HintSize="416,188" sap2010:WorkflowViewState.IdRef="TypeInto_2">
+      <ui:TypeInto AlterIfDisabled="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" DelayBefore="500" DisplayName="Type Into - Número: " EmptyField="True" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="TypeInto_2">
         <ui:TypeInto.Target>
-          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="449ed9b9-4d13-456f-b1eb-60341274fdd7" InformativeScreenshot="d40db960a2343fbef27bd73eae841329" Selector="&lt;wnd app='sefip.exe' cls='TfrmConfiguraSEFIP' title='Sistema Empresa de Recolhimento do FGTS e Informações à Previdên*' /&gt;&lt;wnd cls='TPage' title='ManterResponsavel' /&gt;&lt;wnd cls='TGroupBox' title='Inscrição' /&gt;&lt;wnd cls='TMaskEdit' /&gt;" WaitForReady="COMPLETE">
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="449ed9b9-4d13-456f-b1eb-60341274fdd7" InformativeScreenshot="d40db960a2343fbef27bd73eae841329" Selector="&lt;wnd app='sefip.exe' cls='TfrmPrincipalSEFIP' title='SEFIP - Inclusão de Nova Empresa' /&gt;&lt;wnd cls='TGroupBox' title='Inscrição' /&gt;&lt;wnd cls='TMaskEdit' /&gt;" WaitForReady="COMPLETE">
             <ui:Target.TimeoutMS>
               <InArgument x:TypeArguments="x:Int32" />
             </ui:Target.TimeoutMS>
@@ -133,14 +133,14 @@
         </ui:TypeInto.Text>
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
             <x:Boolean x:Key="IsPinned">False</x:Boolean>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
       </ui:TypeInto>
       <ui:TypeInto AlterIfDisabled="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" DelayBefore="500" DisplayName="Type Into - Razão Social" sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="TypeInto_3">
         <ui:TypeInto.Target>
-          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="ed54f994-b8f8-48ed-a5b9-f6fafe943c04" InformativeScreenshot="1de5e8bbf7c5af7ce834ccd0a95a0252" Selector="&lt;wnd app='sefip.exe' cls='TfrmConfiguraSEFIP' title='Sistema Empresa de Recolhimento do FGTS e Informações à Previdên*' /&gt;&lt;wnd cls='TPage' title='ManterResponsavel' /&gt;&lt;wnd cls='TGroupBox' title='Inscrição' /&gt;&lt;wnd cls='TEdit' /&gt;" WaitForReady="COMPLETE">
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="ed54f994-b8f8-48ed-a5b9-f6fafe943c04" InformativeScreenshot="cb6d00e71849cc3e312b3368fd780fd2" Selector="&lt;wnd app='sefip.exe' cls='TfrmPrincipalSEFIP' title='SEFIP - Inclusão de Nova Empresa' /&gt;&lt;wnd cls='TGroupBox' title='Inscrição' /&gt;&lt;wnd cls='TEdit' /&gt;" WaitForReady="COMPLETE">
             <ui:Target.TimeoutMS>
               <InArgument x:TypeArguments="x:Int32" />
             </ui:Target.TimeoutMS>
